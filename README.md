@@ -24,7 +24,7 @@
 
 ## 문의 · 버그 제보
 
-[피드백 보내기](https://shakedock.pages.dev/feedback.html) · 또는 이 저장소의 Issues
+[피드백 보내기](https://shakedock.00718shiki.workers.dev/feedback.html) · 또는 이 저장소의 Issues
 
 ---
 
