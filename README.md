@@ -4,6 +4,10 @@
 
 [한국어 설명은 아래에 있습니다 ↓](#한국어)
 
+[![Shakedock demo: shake a file to bring up the shelf, park it, then drop it anywhere](media/demo-en.webp)](https://shakedock.00718shiki.workers.dev/?from=github)
+
+[▶ Watch with sound on the website](https://shakedock.00718shiki.workers.dev/?from=github)
+
 **[⬇ Download for Mac](https://github.com/s5jjmn28sj-cyber/shakedock/releases/latest/download/Shakedock.dmg)** · [Website](https://shakedock.00718shiki.workers.dev/?from=github) · [Release notes](https://github.com/s5jjmn28sj-cyber/shakedock/releases)
 
 macOS 13 Ventura or later · Apple Silicon and Intel · Notarized by Apple
@@ -49,6 +53,10 @@ This repository is for downloads. It doesn't contain the source code.
 ## 한국어
 
 **흔들어 부르는 맥 파일 선반. 기본은 무료, Pro는 $1.99 한 번 결제입니다.**
+
+[![Shakedock 시연: 파일을 흔들어 선반을 부르고, 올려 두었다가 꺼내기](media/demo-ko.webp)](https://shakedock.00718shiki.workers.dev/?from=github)
+
+[▶ 홈페이지에서 소리와 함께 보기](https://shakedock.00718shiki.workers.dev/?from=github)
 
 **[⬇ 무료 다운로드](https://github.com/s5jjmn28sj-cyber/shakedock/releases/latest/download/Shakedock.dmg)** · [홈페이지](https://shakedock.00718shiki.workers.dev/?from=github) · [업데이트 내역](https://github.com/s5jjmn28sj-cyber/shakedock/releases)
 
