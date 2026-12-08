@@ -1,34 +1,91 @@
 # Shakedock
 
-흔들어 부르는 macOS 파일 선반. 파일을 끌고 다가가면 선반이 점점 환하게 빛납니다.
+**A drag-and-drop shelf for Mac. Free, or $1.99 once for Pro.**
 
-**[⬇ 최신 버전 다운로드](../../releases/latest)** · macOS 13 Ventura 이상 · Apple Silicon / Intel
+[한국어 설명은 아래에 있습니다 ↓](#한국어)
 
-## 설치
+**[⬇ Download for Mac](https://github.com/s5jjmn28sj-cyber/shakedock/releases/latest/download/Shakedock.dmg)** · [Website](https://shakedock.00718shiki.workers.dev/?from=github) · [Release notes](https://github.com/s5jjmn28sj-cyber/shakedock/releases)
 
-1. `Shakedock-x.y.z.dmg` 를 받아 더블클릭
-2. 열린 창에서 Shakedock 을 **응용 프로그램** 폴더로 드래그
-3. **처음 한 번만** 한 단계가 더 필요합니다
-   - 두 번 눌러도 열리지 않으면 **시스템 설정 → 개인정보 보호 및 보안**으로 가서
-     맨 아래 **"그래도 열기"** 를 누르세요
-   - macOS 14 이하에서는 아이콘을 **우클릭 → 열기** 로도 됩니다
+macOS 13 Ventura or later · Apple Silicon and Intel · Notarized by Apple
 
-3번이 필요한 이유: 아직 Apple 개발자 등록(연 $99) 전이라 macOS 가 "확인되지 않은 개발자"
-안내를 띄웁니다. 등록비가 모이면 이 단계는 사라집니다.
+## What it does
 
-## 첫 실행 권한
+Shake a file mid-drag and the shelf appears next to your cursor. Park the file there, open the place it's going, then drag it back out.
 
-손쉬운 사용 · 입력 모니터링을 요청합니다. 전역 단축키(⌃⌥⌘D)와 드래그 중 흔들기 감지에만
-쓰이며, 키 입력을 기록하거나 저장하지 않습니다.
+| Free | Pro: $1.99, pay once |
+|---|---|
+| Shake to summon, or use a shortcut | **Screen Capture**: screenshots fly onto the shelf |
+| Drop several files and they stack into one tile | **Shelf History**: bring back files from the last 7 days |
+| Quick Look with Space | **Catch Clipboard**: turn what you copied into a tile |
+| 5-second undo | **Tile Notes**: a color and a short note on any tile |
+| 1 warp gate: drop a tile on it to move the file into a folder | More warp gates, 6 more warp effects, 12 glass colors |
 
-## 파일은 어디로도 가지 않습니다
+No subscription, no account. [Get Pro on Gumroad](https://kurashi7.gumroad.com/l/pvizdc), then paste your license key in **menu bar icon → Shakedock Pro**.
 
-선반은 원본 파일의 위치만 기억합니다. 네트워크 전송이 없습니다.
+## Install
 
-## 문의 · 버그 제보
+1. Download `Shakedock.dmg` and double-click it.
+2. Drag Shakedock into your **Applications** folder.
+3. Open it, grab a file and shake.
 
-[피드백 보내기](https://shakedock.00718shiki.workers.dev/feedback.html) · 또는 이 저장소의 Issues
+Shakedock doesn't need Accessibility or Input Monitoring permission. macOS may ask for access the first time you use a folder such as Desktop or Downloads.
+
+## Privacy
+
+Your files never leave your Mac. The app goes online for only three things:
+
+- checking for a new version once a day (GitHub)
+- verifying a Pro license key when you enter it (Gumroad)
+- sending feedback, when you press Send
+
+## Feedback
+
+[Send feedback](https://shakedock.00718shiki.workers.dev/feedback.html?lang=en) or [open an issue](https://github.com/s5jjmn28sj-cyber/shakedock/issues).
+
+This repository is for downloads. It doesn't contain the source code.
 
 ---
 
-이 저장소는 배포용입니다. 소스 코드는 포함되어 있지 않습니다.
+## 한국어
+
+**흔들어 부르는 맥 파일 선반. 기본은 무료, Pro는 $1.99 한 번 결제입니다.**
+
+**[⬇ 무료 다운로드](https://github.com/s5jjmn28sj-cyber/shakedock/releases/latest/download/Shakedock.dmg)** · [홈페이지](https://shakedock.00718shiki.workers.dev/?from=github) · [업데이트 내역](https://github.com/s5jjmn28sj-cyber/shakedock/releases)
+
+macOS 13 Ventura 이상 · Apple Silicon과 Intel · Apple 공증 완료
+
+### 이런 앱입니다
+
+파일을 잡고 흔들면 선반이 커서 옆에 나타납니다. 선반에 올려 두고, 옮길 곳을 연 다음 다시 꺼내면 됩니다.
+
+| 무료 | Pro: $1.99 한 번 결제 |
+|---|---|
+| 흔들거나 단축키로 부르기 | **스크린샷 담기**: 찍으면 선반으로 날아옵니다 |
+| 여러 파일을 타일 하나로 묶기 | **선반 기록**: 최근 7일 파일을 다시 꺼냅니다 |
+| Space로 미리보기 | **클립보드 담기**: 복사한 것이 타일이 됩니다 |
+| 5초 되돌리기 | **타일 메모**: 타일에 색과 짧은 메모를 답니다 |
+| 워프 게이트 1개: 타일을 놓으면 파일이 폴더로 이동 | 워프 게이트 여러 개, 워프 이펙트 6종 추가, 유리 색 12가지 |
+
+구독도 계정도 없습니다. [Gumroad에서 Pro를 구매](https://kurashi7.gumroad.com/l/pvizdc)한 뒤 **메뉴 막대 아이콘 → Shakedock Pro**에 정품 번호를 붙여넣으세요.
+
+### 설치
+
+1. `Shakedock.dmg`를 받아 더블클릭합니다.
+2. Shakedock을 **응용 프로그램** 폴더로 끌어다 놓습니다.
+3. 앱을 열고 파일을 잡아 흔들어 보세요.
+
+손쉬운 사용·입력 모니터링 권한은 필요 없습니다. 데스크탑이나 다운로드 같은 폴더를 처음 쓸 때 맥이 접근을 허용할지 물을 수 있습니다.
+
+### 개인 정보
+
+파일은 Mac 밖으로 나가지 않습니다. 앱이 인터넷에 연결하는 경우는 세 가지뿐입니다.
+
+- 하루 한 번 새 버전 확인 (GitHub)
+- Pro 정품 번호를 넣을 때 확인 (Gumroad)
+- 직접 보내기를 누른 피드백
+
+### 문의 · 버그 제보
+
+[피드백 보내기](https://shakedock.00718shiki.workers.dev/feedback.html?lang=ko) 또는 [Issues](https://github.com/s5jjmn28sj-cyber/shakedock/issues)에 남겨 주세요.
+
+이 저장소는 다운로드용입니다. 소스 코드는 들어 있지 않습니다.
