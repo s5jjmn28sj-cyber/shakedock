@@ -46,6 +46,8 @@ Your files never leave your Mac. The app goes online for only three things:
 
 [Send feedback](https://shakedock.00718shiki.workers.dev/feedback.html?lang=en) or [open an issue](https://github.com/s5jjmn28sj-cyber/shakedock/issues).
 
+[YouTube](https://www.youtube.com/@shakedock) · [Instagram](https://www.instagram.com/shakedock/)
+
 This repository is for downloads. It doesn't contain the source code.
 
 ---
@@ -95,5 +97,7 @@ macOS 13 Ventura 이상 · Apple Silicon과 Intel · Apple 공증 완료
 ### 문의 · 버그 제보
 
 [피드백 보내기](https://shakedock.00718shiki.workers.dev/feedback.html?lang=ko) 또는 [Issues](https://github.com/s5jjmn28sj-cyber/shakedock/issues)에 남겨 주세요.
+
+[YouTube](https://www.youtube.com/@shakedock) · [Instagram](https://www.instagram.com/shakedock/)
 
 이 저장소는 다운로드용입니다. 소스 코드는 들어 있지 않습니다.
