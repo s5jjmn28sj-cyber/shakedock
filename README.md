@@ -19,9 +19,10 @@ Shake a file mid-drag and the shelf appears next to your cursor. Park the file t
 | Free | Pro: $1.99, pay once |
 |---|---|
 | Shake to summon, or use a shortcut | **Screen Capture**: screenshots fly onto the shelf |
-| Drop several files and they stack into one tile | **Shelf History**: bring back files from the last 7 days |
-| Quick Look with Space | **Catch Clipboard**: turn what you copied into a tile |
-| 5-second undo | **Tile Notes**: a color and a short note on any tile |
+| Drop several files and they stack into one tile | **Watch Folder**: new files land on the shelf |
+| Quick Look with Space | **Shelf History**: bring back files from the last 7 days |
+| 5-second undo | **Catch Clipboard**: turn what you copied into a tile |
+| See the shelf as a list | **Tile Notes**: a color and a short note on any tile |
 | 1 warp gate: drop a tile on it to move the file into a folder | More warp gates, 6 more warp effects, 12 glass colors |
 
 No subscription, no account. [Get Pro on Gumroad](https://kurashi7.gumroad.com/l/pvizdc), then paste your license key in **menu bar icon → Shakedock Pro**.
@@ -71,9 +72,10 @@ macOS 13 Ventura 이상 · Apple Silicon과 Intel · Apple 공증 완료
 | 무료 | Pro: $1.99 한 번 결제 |
 |---|---|
 | 흔들거나 단축키로 부르기 | **스크린샷 담기**: 찍으면 선반으로 날아옵니다 |
-| 여러 파일을 타일 하나로 묶기 | **선반 기록**: 최근 7일 파일을 다시 꺼냅니다 |
-| Space로 미리보기 | **클립보드 담기**: 복사한 것이 타일이 됩니다 |
-| 5초 되돌리기 | **타일 메모**: 타일에 색과 짧은 메모를 답니다 |
+| 여러 파일을 타일 하나로 묶기 | **폴더 지켜보기**: 새 파일이 바로 선반에 |
+| Space로 미리보기 | **선반 기록**: 최근 7일 파일을 다시 꺼냅니다 |
+| 5초 되돌리기 | **클립보드 담기**: 복사한 것이 타일이 됩니다 |
+| 목록으로 보기 | **타일 메모**: 타일에 색과 짧은 메모를 답니다 |
 | 워프 게이트 1개: 타일을 놓으면 파일이 폴더로 이동 | 워프 게이트 여러 개, 워프 이펙트 6종 추가, 유리 색 12가지 |
 
 구독도 계정도 없습니다. [Gumroad에서 Pro를 구매](https://kurashi7.gumroad.com/l/pvizdc)한 뒤 **메뉴 막대 아이콘 → Shakedock Pro**에 정품 번호를 붙여넣으세요.
