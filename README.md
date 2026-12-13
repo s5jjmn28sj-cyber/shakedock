@@ -24,6 +24,7 @@ Shake a file mid-drag and the shelf appears next to your cursor. Park the file t
 | 5-second undo | **Catch Clipboard**: turn what you copied into a tile |
 | See the shelf as a list | **Tile Notes**: a color and a short note on any tile |
 | 1 warp gate: drop a tile on it to move the file into a folder | More warp gates, 6 more warp effects, 12 glass colors |
+| | **AirDrop gate**: drop a tile on it to send to a nearby iPhone, iPad or Mac |
 
 No subscription, no account. [Get Pro on Gumroad](https://kurashi7.gumroad.com/l/pvizdc), then paste your license key in **menu bar icon → Shakedock Pro**.
 
@@ -37,7 +38,7 @@ Shakedock doesn't need Accessibility or Input Monitoring permission. macOS may a
 
 ## Privacy
 
-Your files never leave your Mac. The app goes online for only three things:
+Your files never leave your Mac unless you send one yourself through the AirDrop gate, straight to a device you pick. The app goes online for only three things:
 
 - checking for a new version once a day (GitHub)
 - verifying a Pro license key when you enter it (Gumroad)
@@ -50,6 +51,8 @@ Your files never leave your Mac. The app goes online for only three things:
 [YouTube](https://www.youtube.com/@shakedock) · [Instagram](https://www.instagram.com/shakedock/)
 
 This repository is for downloads. It doesn't contain the source code.
+
+Apple, AirDrop, iPhone, iPad, Mac and macOS are trademarks of Apple Inc., registered in the U.S. and other countries and regions.
 
 ---
 
@@ -77,6 +80,7 @@ macOS 13 Ventura 이상 · Apple Silicon과 Intel · Apple 공증 완료
 | 5초 되돌리기 | **클립보드 담기**: 복사한 것이 타일이 됩니다 |
 | 목록으로 보기 | **타일 메모**: 타일에 색과 짧은 메모를 답니다 |
 | 워프 게이트 1개: 타일을 놓으면 파일이 폴더로 이동 | 워프 게이트 여러 개, 워프 이펙트 6종 추가, 유리 색 12가지 |
+| | **AirDrop 게이트**: 타일을 놓으면 근처 iPhone · iPad · Mac으로 보냅니다 |
 
 구독도 계정도 없습니다. [Gumroad에서 Pro를 구매](https://kurashi7.gumroad.com/l/pvizdc)한 뒤 **메뉴 막대 아이콘 → Shakedock Pro**에 정품 번호를 붙여넣으세요.
 
@@ -90,7 +94,7 @@ macOS 13 Ventura 이상 · Apple Silicon과 Intel · Apple 공증 완료
 
 ### 개인 정보
 
-파일은 Mac 밖으로 나가지 않습니다. 앱이 인터넷에 연결하는 경우는 세 가지뿐입니다.
+AirDrop 게이트로 직접 보낼 때가 아니면 파일은 Mac 밖으로 나가지 않습니다(보낼 때도 고른 기기로 바로 갑니다). 앱이 인터넷에 연결하는 경우는 세 가지뿐입니다.
 
 - 하루 한 번 새 버전 확인 (GitHub)
 - Pro 정품 번호를 넣을 때 확인 (Gumroad)
@@ -103,3 +107,5 @@ macOS 13 Ventura 이상 · Apple Silicon과 Intel · Apple 공증 완료
 [YouTube](https://www.youtube.com/@shakedock) · [Instagram](https://www.instagram.com/shakedock/)
 
 이 저장소는 다운로드용입니다. 소스 코드는 들어 있지 않습니다.
+
+Apple, AirDrop, iPhone, iPad, Mac, macOS는 미국 및 기타 국가와 지역에서 등록된 Apple Inc.의 상표입니다.
