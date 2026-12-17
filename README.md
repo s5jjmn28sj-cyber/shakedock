@@ -42,7 +42,7 @@ Your files never leave your Mac unless you send one yourself through the AirDrop
 
 - checking for a new version once a day (GitHub)
 - verifying a Pro license key when you enter it (Gumroad)
-- sending feedback, when you press Send
+- sending feedback, when you press Send. It includes the app and macOS versions, your Mac model and number of displays, and the app's settings, all shown before you send, and never file or folder names
 
 ## Feedback
 
@@ -98,7 +98,7 @@ AirDrop 게이트로 직접 보낼 때가 아니면 파일은 Mac 밖으로 나�
 
 - 하루 한 번 새 버전 확인 (GitHub)
 - Pro 정품 번호를 넣을 때 확인 (Gumroad)
-- 직접 보내기를 누른 피드백
+- 직접 보내기를 누른 피드백. 앱과 macOS 버전, 맥 기종과 화면 수, 앱 설정이 함께 가며 보내기 전에 모두 볼 수 있습니다. 파일이나 폴더 이름은 가지 않습니다
 
 ### 문의 · 버그 제보
 
